@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <!-- Relative, so the site works under any GitHub Pages repo name. -->
+  <base href="./">
+  <meta charset="UTF-8">
+  <meta name="description" content="L-Fit: workout planning, coaching and personal bests.">
+  <meta name="theme-color" content="#08111F">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="L-Fit">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>L-Fit</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #08111F; }
+    #loading {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 20px; padding: 24px;
+      color: #CBD5E1; font: 16px system-ui, sans-serif; text-align: center;
+    }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <img src="icons/icon-192.png" alt="">
+    <div id="loading-text">Opening L-Fit…</div>
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
